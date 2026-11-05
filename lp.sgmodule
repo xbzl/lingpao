@@ -3,7 +3,7 @@
 #!system=ios
 
 [Script]
-零跑启动页测试 = type=http-response,pattern=^https?://(?:118\.31\.12\.202|116\.62\.174\.240)/app-community/appStartJump/getJumpPage(?:\?|$),requires-body=true,max-size=16384,script-path=https://raw.githubusercontent.com/你的GitHub用户名/你的仓库/main/ZeroLeap-StartJump.js
+零跑启动页测试 = type=http-response,pattern=^https?://(?:118\.31\.12\.202|116\.62\.174\.240)/app-community/appStartJump/getJumpPage(?:\?|$),requires-body=true,max-size=16384,script-path=https://raw.githubusercontent.com/xbzl/lingpao/refs/heads/main/lp.js?token=GHSAT0AAAAAAEPDR66KOJLEJ3WXPWXPEX442XMR7GQ
 
 [MITM]
 hostname = 118.31.12.202, 116.62.174.240
